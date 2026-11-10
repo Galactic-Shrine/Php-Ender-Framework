@@ -1,0 +1,22 @@
+{
+  "name": "ender/framework",
+  "description": "Standard Ender framework distribution (PHP 8.4+, modular, without Symfony/Twig).",
+  "type": "metapackage",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/config": "^0.1",
+    "ender/dotenv": "^0.1",
+    "ender/dependency-injection": "^0.1",
+    "ender/runtime": "^0.1",
+    "ender/identity": "^0.1",
+    "ender/identity-gsid": "^0.1",
+    "ender/text-manager": "^0.1",
+    "ender/exception-bundle": "^0.1",
+    "ender/console": "^0.1",
+    "ender/http-foundation": "^0.1",
+    "ender/routing": "^0.1",
+    "ender/http-kernel": "^0.1",
+    "ender/framework-bundle": "^0.1"
+  }
+}
